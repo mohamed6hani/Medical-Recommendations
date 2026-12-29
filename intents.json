@@ -1,0 +1,46 @@
+{
+  "greeting": {
+    "patterns": ["hello", "hi", "hey there", "good morning", "good evening", "hi, how are you", "hello, can you help me", "is anyone there"],
+    "reply": "Hello! I can share general tips on sleep, stress, colds, headaches and healthy habits. What would you like to know?"
+  },
+  "goodbye": {
+    "patterns": ["bye", "goodbye", "see you later", "talk to you soon", "I have to go now", "that is all for today", "good night", "bye for now"],
+    "reply": "Goodbye, and take care."
+  },
+  "thanks": {
+    "patterns": ["thank you", "thanks", "thanks a lot", "that helped me", "that was useful", "I appreciate it", "great, thanks", "thank you so much"],
+    "reply": "You're welcome."
+  },
+  "sleep": {
+    "patterns": ["I can't sleep", "I have trouble sleeping", "how can I sleep better", "I keep waking up at night", "I only slept three hours", "I feel tired because I sleep badly", "what helps with insomnia", "I lie awake for hours", "my sleep schedule is a mess", "how do I fall asleep faster"],
+    "reply": "Going to bed and getting up at the same time every day helps, and so does less caffeine and screen time in the evening. If it goes on for a few weeks or affects your day, see a doctor."
+  },
+  "stress": {
+    "patterns": ["I feel stressed", "I am worried about my exams", "work is too much for me", "how do I deal with stress", "I am nervous about tomorrow", "I feel under pressure", "I am overwhelmed", "I can't relax", "how can I calm down", "I am anxious about my job"],
+    "reply": "That sounds hard. A short walk, slow breathing or talking to someone you trust can help. If the worry stays with you most days, a doctor or counsellor can help."
+  },
+  "cold": {
+    "patterns": ["I have a cold", "my nose is running", "I have a sore throat", "I keep sneezing", "I have a cough", "what should I do for the flu", "my nose is blocked", "I caught a cold from my brother", "how long does a cold last", "my throat hurts when I swallow"],
+    "reply": "Most colds get better on their own within one to two weeks. Rest and drink enough. See a doctor if you have a high fever, trouble breathing, or feel worse after getting better."
+  },
+  "headache": {
+    "patterns": ["I have a headache", "my head hurts", "what helps with a headache", "I get headaches often", "my head is pounding", "I have a migraine", "my head has been aching all day", "why do I keep getting headaches", "screens give me a headache", "I woke up with a headache"],
+    "reply": "Rest, water and a break from screens often help. See a doctor if headaches come often. Get help right away if one is sudden and very strong, or comes with fever, confusion, weakness or trouble seeing."
+  },
+  "exercise": {
+    "patterns": ["how much should I exercise", "I want to be more active", "what exercise is good for beginners", "is walking enough exercise", "I sit all day", "how do I start running", "I want to get fitter", "how often should I train", "I never do any sport", "what are easy exercises at home"],
+    "reply": "The World Health Organization suggests at least 150 minutes of moderate activity a week, such as fast walking. Start small. If you have a health condition, ask a doctor first."
+  },
+  "medicine": {
+    "patterns": ["which medicine should I take", "can I take two pills", "what is the dose for this medicine", "can I take this with my other tablets", "do I need antibiotics", "I forgot to take my medicine", "what are the side effects of this drug", "can I stop taking my tablets", "is this medicine safe for me", "which painkiller is best"],
+    "reply": "I can't advise on medicines or doses. Please ask a pharmacist or your doctor, and read the leaflet in the box."
+  },
+  "appointment": {
+    "patterns": ["how do I book an appointment", "I want to see a doctor", "I need a check-up", "which doctor should I go to", "when should I see a doctor", "can you book a visit for me", "I need to talk to a specialist", "how do I find a clinic", "should I go to the hospital", "I want to make an appointment"],
+    "reply": "I can't book visits. A family doctor is a good first step and can send you to a specialist if needed. If it feels urgent, go to a hospital."
+  },
+  "off_topic": {
+    "patterns": ["what is the weather today", "what is the time", "who won the match", "who is the president", "what is the best phone", "how do I cook rice", "how much is a ticket", "tell me about history", "where is the nearest station", "can you write an email", "what is the meaning of this word", "how old are you", "which film should I watch", "how do I fix my laptop", "can you solve this equation"],
+    "reply": "I'm not sure I understood. You can ask me about sleep, stress, colds, headaches or exercise."
+  }
+}
